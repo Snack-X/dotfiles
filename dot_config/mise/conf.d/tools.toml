@@ -1,0 +1,16 @@
+[tools]
+# dev
+1password = "latest"
+chezmoi = "latest"
+gh = "latest"
+
+# node
+node = "26"
+pnpm = "latest"
+
+# python
+python = "3.14"
+uv = "latest"
+
+# llm
+claude = "latest"

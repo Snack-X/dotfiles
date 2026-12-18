@@ -1,3 +1,6 @@
+%hidden HOSTNAME={{ .tmux.hostname | quote }}
+%hidden HOSTNAME_SHORT={{ .tmux.hostname_short | quote }}
+
 ################################################################################
 
 # colorful terminal
@@ -15,7 +18,7 @@ set-window-option -g automatic-rename on
 
 # change terminal title
 set -g set-titles on
-set -g set-titles-string 'session[#S]->window[#I:#P] #W'
+set -g set-titles-string "$HOSTNAME | #S:#I:#P | #W"
 
 # 1-based window number
 # `C-a 1-9` as window select
@@ -82,7 +85,7 @@ set -g status-style fg=$C_GRAY,bg=$C_BLACK
 
 # Left side of status bar
 set -g status-left-length 50
-set -g status-left "#[fg=$C_BLACK,bg=$C_BLUE,bold] sess[#S] #[fg=$C_BLUE,bg=$C_GRAY,nobold]#[fg=$C_BLACK,bg=$C_GRAY,bold] window[#I:#P] #[fg=$C_GRAY,bg=$C_BLACK,nobold]"
+set -g status-left "#[fg=$C_BLACK,bg=$C_BLUE,bold] $HOSTNAME_SHORT #[fg=$C_BLUE,bg=$C_GRAY,nobold]#[fg=$C_BLACK,bg=$C_GRAY,bold] #S:#I:#P #[fg=$C_GRAY,bg=$C_BLACK,nobold]"
 
 # Right side of status bar
 set -g status-right-length 50

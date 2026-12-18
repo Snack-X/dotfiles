@@ -1,9 +1,6 @@
-[tools]
-1password = "latest"
-chezmoi = "latest"
-node = "24"
-packer = "latest"
-pnpm = "latest"
-python = "3.13"
-terraform = "latest"
-uv = "latest"
+[settings]
+minimum_release_age = "24h"
+
+[settings.write_targets]
+tools = "~/.config/mise/conf.d/tools.local.toml"
+

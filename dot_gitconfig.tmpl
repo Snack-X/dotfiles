@@ -46,8 +46,6 @@ autoupdate = true
 [tag]
 sort = version:refname
 
-[includeIf "hasconfig:remote.*.url:github-personal:**/**"]
-path = ~/.config/git/personal
-
-[includeIf "hasconfig:remote.*.url:github-theori:**/**"]
-path = ~/.config/git/theori
+[user]
+name = {{ .git.user.name | quote }}
+email = {{ .git.user.email | quote }}

@@ -1,0 +1,9 @@
+Host github.com
+    User git
+    IdentityFile {{ .ssh.github_identity_file }}
+    IdentitiesOnly yes
+
+Host gitlab.com
+    User git
+    IdentityFile {{ .ssh.gitlab_identity_file }}
+    IdentitiesOnly yes

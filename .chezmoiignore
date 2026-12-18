@@ -1,0 +1,4 @@
+README.md
+
+.config/mise/config.local.toml
+.config/mise/conf.d/*/*.local.toml
