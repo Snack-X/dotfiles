@@ -1,5 +1,7 @@
 {{ if eq .chezmoi.os "darwin" -}}
-eval "$(/opt/homebrew/bin/brew shellenv)"
+eval "$(/opt/homebrew/bin/brew shellenv zsh)"
 {{ end -}}
 
 eval "$(mise activate zsh --shims)"
+
+[[ -f "$HOME/.zprofile.after" ]] && source $HOME/.zprofile.after
